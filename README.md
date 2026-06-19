@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋 I'm Araiz
 
-<!--
-**araiz47/araiz47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student  
+🌱 Learning Full Stack Web Development  
+🚀 Building projects with HTML, CSS, JavaScript & Python  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Currently Learning
+- JavaScript
+- Full Stack Development (IBM Course)
+- Basic DSA
+
+---
+
+## 🛠️ Tech Stack
+- HTML, CSS, JavaScript
+- Python
+- Git & GitHub
+
+---
+⭐ Learning by building real projects
