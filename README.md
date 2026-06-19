@@ -8,7 +8,7 @@
 
 ## 🧠 Currently Learning
 - JavaScript
-- Full Stack Development (IBM Course)
+- Full Stack Development
 - Basic DSA
 
 ---
